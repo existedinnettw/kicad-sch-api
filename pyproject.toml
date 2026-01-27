@@ -103,6 +103,7 @@ markers = [
     "performance: Performance and benchmarking tests",
     "format: Format preservation tests",
     "validation: Validation and error handling tests",
+    "asyncio: Test run under asyncio context",
 ]
 filterwarnings = [
     "ignore::DeprecationWarning",
@@ -187,4 +188,5 @@ exclude_lines = [
 dev = [
     "build>=1.3.0",
     "pytest-cov>=6.2.1",
+    "pytest-asyncio>=0.21.0",
 ]
